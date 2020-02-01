@@ -1,2 +1,2 @@
-# mini-raft
-A minimal raft implementation
+# raft
+Raft implementation in Go, companion for blog posts
